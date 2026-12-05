@@ -9,7 +9,7 @@ export default function Estadio3D() {
       <header className="stadium-page-header">
         <Link to="/" className="back-button">
           <ArrowLeft size={20} />
-          Voltar para o início
+          Voltar ao início
         </Link>
 
         <span className="stadium-page-brand">
@@ -19,17 +19,19 @@ export default function Estadio3D() {
 
       <section className="stadium-page-content">
         <div className="stadium-page-heading">
-          <span>EXPERIÊNCIA IMERSIVA 3D</span>
+          <span>EXPERIÊNCIA 3D INTERATIVA</span>
+
           <h1>Arena Castelão</h1>
+
           <p>
-            Explore o estádio, observe o campo e descubra
-            uma nova maneira de escolher seu lugar.
+            Explore cada perspectiva do estádio e conheça o ambiente
+            antes de escolher seu lugar para o próximo evento.
           </p>
         </div>
 
         <div className="stadium-viewer">
           <div className="viewer-label">
-            <span>MODELO 3D EXPERIMENTAL</span>
+            <span>PRÉVIA INTERATIVA DO ESTÁDIO</span>
             <Maximize2 size={18} />
           </div>
 
