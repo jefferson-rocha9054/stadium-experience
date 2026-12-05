@@ -1,7 +1,6 @@
-
-
 import './App.css'
 import { Link } from 'react-router-dom'
+import heroImg from './assets/estadio-hero.png'
 import {
   ShieldCheck,
   Zap,
@@ -70,9 +69,8 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-badge">
-            <strong>360°</strong>
-            <span>Experiência 3D</span>
+          <div className="hero-visual">
+            <img src={heroImg} alt="Estádio visto de cima, à noite, lotado" />
           </div>
         </section>
 

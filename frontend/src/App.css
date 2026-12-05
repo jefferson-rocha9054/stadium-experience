@@ -1,5 +1,6 @@
-
-/* CONFIGURAÇÕES GERAIS */
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
 
 * {
   margin: 0;
@@ -32,10 +33,12 @@ button {
   cursor: pointer;
 }
 
-/* CABEÇALHO */
+/* =========================================
+   CABEÇALHO DA PÁGINA INICIAL
+========================================= */
 
 .header {
-  height: 85px;
+  min-height: 85px;
   padding: 0 5%;
   display: flex;
   align-items: center;
@@ -93,7 +96,9 @@ button {
   color: #03100a;
 }
 
-/* DESTAQUE PRINCIPAL */
+/* =========================================
+   DESTAQUE PRINCIPAL
+========================================= */
 
 .hero {
   min-height: 480px;
@@ -190,31 +195,32 @@ button {
   color: #00e65c;
 }
 
-.hero-badge {
+.hero-visual {
   position: relative;
   z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-top: 200px;
-  padding: 18px;
-  border-left: 3px solid #00e65c;
-  background: rgba(3, 11, 22, 0.7);
-  border-radius: 8px;
+  width: 480px;
+  max-width: 42%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 230, 92, 0.35);
+  box-shadow:
+    0 0 25px rgba(0, 230, 92, 0.15),
+    0 20px 45px rgba(0, 0, 0, 0.45);
 }
 
-.hero-badge strong {
-  font-size: 32px;
-  color: #00e65c;
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.hero-badge span {
-  font-weight: bold;
-}
+/* =========================================
+   SEÇÕES E TÍTULOS
+========================================= */
 
-/* PRÓXIMOS JOGOS */
-
-.games {
+.stadium-section {
   padding: 65px 5%;
 }
 
@@ -233,6 +239,104 @@ button {
 .section-heading > a {
   color: #00e65c;
   font-weight: bold;
+}
+
+.section-heading p {
+  color: #9eafc0;
+  line-height: 1.7;
+  margin-top: 12px;
+  max-width: 650px;
+}
+
+/* =========================================
+   ACESSO À EXPERIÊNCIA 3D
+========================================= */
+
+.stadium-access {
+  margin-top: 35px;
+  padding: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: #111a16;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stadium-access-info {
+  max-width: 520px;
+}
+
+.stadium-access-label {
+  color: #48e88a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.stadium-access-info h3 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.stadium-access-info p {
+  color: #a5b1aa;
+  line-height: 1.7;
+}
+
+.stadium-glow-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 25px;
+  border: 1px solid #39f58a;
+  border-radius: 10px;
+  background: #10251a;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 8px rgba(57, 245, 138, 0.65),
+    0 0 20px rgba(57, 245, 138, 0.35),
+    inset 0 0 12px rgba(57, 245, 138, 0.12);
+  animation: stadiumGlow 2s infinite alternate;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.stadium-glow-button:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: #17452b;
+  box-shadow:
+    0 0 12px rgba(57, 245, 138, 0.9),
+    0 0 35px rgba(57, 245, 138, 0.65);
+}
+
+.button-arrow {
+  font-size: 22px;
+}
+
+@keyframes stadiumGlow {
+  from {
+    box-shadow:
+      0 0 6px rgba(57, 245, 138, 0.4),
+      0 0 15px rgba(57, 245, 138, 0.2);
+  }
+
+  to {
+    box-shadow:
+      0 0 12px rgba(57, 245, 138, 0.8),
+      0 0 30px rgba(57, 245, 138, 0.5);
+  }
+}
+
+/* =========================================
+   PRÓXIMOS JOGOS
+========================================= */
+
+.games {
+  padding: 65px 5%;
 }
 
 .games-grid {
@@ -313,7 +417,9 @@ button {
   color: #03100a;
 }
 
-/* DIFERENCIAIS */
+/* =========================================
+   DIFERENCIAIS
+========================================= */
 
 .features {
   margin: 0 5%;
@@ -342,7 +448,9 @@ button {
   font-size: 14px;
 }
 
-/* RODAPÉ */
+/* =========================================
+   RODAPÉ
+========================================= */
 
 footer {
   padding: 28px;
@@ -351,7 +459,142 @@ footer {
   font-size: 13px;
 }
 
-/* RESPONSIVIDADE */
+/* =========================================
+   PÁGINA DA EXPERIÊNCIA 3D
+========================================= */
+
+.stadium-page {
+  min-height: 100vh;
+  width: 100%;
+  background:
+    radial-gradient(ellipse at 50% 0%, #102b25 0%, transparent 55%),
+    #030b16;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.stadium-page-header {
+  width: 100%;
+  min-height: 82px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-bottom: 1px solid #1b302d;
+  background: rgba(3, 11, 22, 0.95);
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #b9c8c5;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.back-button:hover {
+  color: #39f58a;
+}
+
+.stadium-page-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+.stadium-page-brand strong {
+  color: #39f58a;
+}
+
+/* APRESENTAÇÃO DO ESTÁDIO */
+
+.stadium-page-content {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 65px 5% 55px;
+}
+
+.stadium-page-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.stadium-page-heading > span {
+  display: inline-block;
+  color: #39f58a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.stadium-page-heading h1 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+
+.stadium-page-heading p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #aab9b7;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* VISUALIZADOR 3D */
+
+.stadium-viewer {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #203c32;
+  border-radius: 14px;
+  background: #07120f;
+  box-shadow: 0 15px 55px rgba(0, 0, 0, 0.35);
+}
+
+.viewer-label {
+  min-height: 58px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: #0b1915;
+  border-bottom: 1px solid #203c32;
+}
+
+.viewer-label span {
+  color: #39f58a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.viewer-label svg {
+  color: #9eafa8;
+}
+
+.stadium-viewer canvas {
+  display: block;
+  width: 100%;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
 
 @media (max-width: 850px) {
   .header {
@@ -362,7 +605,7 @@ footer {
     gap: 15px;
   }
 
-  .hero-badge {
+  .hero-visual {
     display: none;
   }
 
@@ -418,88 +661,53 @@ footer {
     grid-template-columns: 1fr;
     gap: 35px;
   }
-}
 
-
-/* ACESSO À EXPERIÊNCIA 3D */
-
-.stadium-access {
-  margin-top: 35px;
-  padding: 35px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
-  background: #111a16;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-  flex-wrap: wrap;
-}
-
-.stadium-access-info {
-  max-width: 520px;
-}
-
-.stadium-access-label {
-  color: #48e88a;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.stadium-access-info h3 {
-  font-size: 28px;
-  margin: 12px 0;
-}
-
-.stadium-access-info p {
-  color: #a5b1aa;
-  line-height: 1.7;
-}
-
-.stadium-glow-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 18px 25px;
-  border: 1px solid #39f58a;
-  border-radius: 10px;
-  background: #10251a;
-  color: #ffffff;
-  font-weight: 700;
-  text-decoration: none;
-  box-shadow:
-    0 0 8px rgba(57, 245, 138, 0.65),
-    0 0 20px rgba(57, 245, 138, 0.35),
-    inset 0 0 12px rgba(57, 245, 138, 0.12);
-  animation: stadiumGlow 2s infinite alternate;
-  transition: transform 0.3s ease, background 0.3s ease;
-}
-
-.stadium-glow-button:hover {
-  transform: translateY(-4px) scale(1.03);
-  background: #17452b;
-  box-shadow:
-    0 0 12px rgba(57, 245, 138, 0.9),
-    0 0 35px rgba(57, 245, 138, 0.65);
-}
-
-.button-arrow {
-  font-size: 22px;
-}
-
-@keyframes stadiumGlow {
-  from {
-    box-shadow:
-      0 0 6px rgba(57, 245, 138, 0.4),
-      0 0 15px rgba(57, 245, 138, 0.2);
+  .stadium-page-header {
+    min-height: 72px;
+    padding: 15px 5%;
+    flex-wrap: wrap;
   }
 
-  to {
-    box-shadow:
-      0 0 12px rgba(57, 245, 138, 0.8),
-      0 0 30px rgba(57, 245, 138, 0.5);
+  .stadium-page-brand {
+    font-size: 15px;
+  }
+
+  .back-button {
+    font-size: 12px;
+  }
+
+  .stadium-page-content {
+    padding: 45px 4% 35px;
+  }
+
+  .stadium-page-heading {
+    margin-bottom: 28px;
+  }
+
+  .stadium-page-heading h1 {
+    font-size: 36px;
+  }
+
+  .stadium-page-heading p {
+    font-size: 14px;
+  }
+
+  .viewer-label {
+    min-height: 52px;
+    padding: 0 14px;
+  }
+
+  .viewer-label span {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .stadium-access {
+    padding: 25px;
+  }
+
+  .stadium-glow-button {
+    width: 100%;
+    padding: 16px;
   }
 }
-
